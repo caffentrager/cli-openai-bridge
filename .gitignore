@@ -1,0 +1,6 @@
+# secrets and local state: never commit
+.api_key
+*.key
+.env
+__pycache__/
+*.pyc
